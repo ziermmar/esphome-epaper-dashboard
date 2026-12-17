@@ -1,7 +1,7 @@
 {
   "$schema": "https://esphome.github.io/esp-web-tools/manifest.schema.json",
   "name": "ziermmar.epaper-dashboard",
-  "version": "dev-20261214-2149",
+  "version": "dev-20261217-0057",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -9,15 +9,15 @@
       "chipFamily": "ESP32",
       "ota": {
         "path": "dashboard-epaper-esp32.ota.bin",
-        "md5": "91dd5333c3b9d0e6293ff19464184b9e",
-        "sha256": "6cbc58595b75dd6a0cedfe20fc4ee36b82eff1798fa4d97fabbcc349022c99d0"
+        "md5": "5fbb7a4d7bda520b9a0b098dbbd0e880",
+        "sha256": "0e00374b09a71c6d16b1f350e60aa4829cd2f84dffd8009f3ee9277fe5c2174e"
       },
       "parts": [
         {
           "path": "dashboard-epaper-esp32.factory.bin",
           "offset": 0,
-          "md5": "00b27435b12fa69e9f021596c419ce93",
-          "sha256": "9b85091b649d0294e986cac94500221bc8c5bab7593fe9d7d6b31ffa56dab020"
+          "md5": "7d598fc346836701739bfa6887599456",
+          "sha256": "106b33071ad67d3a3fa54fa9312a33b740527ce9a0a98a3a0d4c6159a058a3dd"
         }
       ]
     }
